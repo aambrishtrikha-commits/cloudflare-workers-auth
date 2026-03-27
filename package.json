@@ -1,0 +1,13 @@
+{
+  "name": "cloudflare-workers-auth",
+  "version": "1.0.0",
+  "description": "Drop-in authentication for Cloudflare Workers — PBKDF2, JWT (jose), RBAC, rate limiting",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "keywords": ["cloudflare-workers", "authentication", "jwt", "pbkdf2", "hono", "authorization", "rbac", "edge-computing", "supabase"],
+  "author": "Ankit Ambrish Trikha",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/aambrishtrikha-commits/cloudflare-workers-auth" },
+  "dependencies": { "jose": "^5.6.0" },
+  "peerDependencies": { "hono": "^4.0.0" }
+}
